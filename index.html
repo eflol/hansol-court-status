@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>한솔 배드민턴 예약현황</title>
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --card: #fff;
+      --ink: #1f2933;
+      --muted: #667085;
+      --line: #e6e1d6;
+      --free: #0f7b4c;
+      --free-bg: #e7f6ee;
+      --busy: #9a3412;
+      --busy-bg: #ffedd5;
+      --pickle: #1d4ed8;
+      --pickle-bg: #dbeafe;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+    }
+    .meta {
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+    .court {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+    }
+    .slot {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+    .slot:last-child { margin-bottom: 0; }
+    .free { background: var(--free-bg); color: var(--free); }
+    .busy { background: var(--busy-bg); color: var(--busy); }
+    .pickle { background: var(--pickle-bg); color: var(--pickle); }
+    .time { font-weight: 700; }
+    a { color: #0f4c81; }
+    .empty { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>한솔 배드민턴 예약현황</h1>
+    <p class="meta">
+      2027(평일) 한솔동복컴(정음관) 배드민턴 사용(개인, 단체)<br>
+      날짜: 2027-01-04
+      (예약)<br>
+      조회: 2026-12-22 21:39+09:00
+    </p>
+    <section class='court'><h2>배드민턴1</h2><div class='slot busy'><span class='time'>09:30~11:30</span><span>**수</span></div><div class='slot free'><span class='time'>11:30~13:30</span><span>예약가능</span></div><div class='slot pickle'><span class='time'>14:00~16:00</span><span>피클볼 이용시간</span></div><div class='slot free'><span class='time'>16:00~18:00</span><span>예약가능</span></div><div class='slot busy'><span class='time'>19:00~21:00</span><span>**지</span></div></section>
+<section class='court'><h2>배드민턴2</h2><div class='slot busy'><span class='time'>09:30~11:30</span><span>**수</span></div><div class='slot free'><span class='time'>11:30~13:30</span><span>예약가능</span></div><div class='slot pickle'><span class='time'>14:00~16:00</span><span>피클볼 이용시간</span></div><div class='slot free'><span class='time'>16:00~18:00</span><span>예약가능</span></div><div class='slot busy'><span class='time'>19:00~21:00</span><span>**지</span></div></section>
+<section class='court'><h2>배드민턴3</h2><div class='slot busy'><span class='time'>09:30~11:30</span><span>**수</span></div><div class='slot busy'><span class='time'>11:30~13:30</span><span>**경</span></div><div class='slot pickle'><span class='time'>14:00~16:00</span><span>피클볼 이용시간</span></div><div class='slot free'><span class='time'>16:00~18:00</span><span>예약가능</span></div><div class='slot busy'><span class='time'>19:00~21:00</span><span>**지</span></div></section>
+<section class='court'><h2>배드민턴4</h2><div class='slot busy'><span class='time'>09:30~11:30</span><span>**경</span></div><div class='slot busy'><span class='time'>11:30~13:30</span><span>**경</span></div><div class='slot pickle'><span class='time'>14:00~16:00</span><span>피클볼 이용시간</span></div><div class='slot free'><span class='time'>16:00~18:00</span><span>예약가능</span></div><div class='slot free'><span class='time'>19:00~21:00</span><span>예약가능</span></div></section>
+    <p class="meta"><a href="https://onestop.sejong.go.kr/">세종시 통합예약 열기</a></p>
+  </main>
+</body>
+</html>
